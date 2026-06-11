@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background: #f4f7fc;
+        }
+
+        /* Navigation Bar */
+        nav{
+            background:#1f3c88;
+            color:white;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:15px 60px;
+        }
+
+        nav .logo{
+            font-size:28px;
+            font-weight:bold;
+        }
+
+        nav ul{
+            list-style:none;
+            display:flex;
+        }
+
+        nav ul li{
+            margin-left:25px;
+        }
+
+        nav ul li a{
+            color:white;
+            text-decoration:none;
+            font-size:17px;
+            transition:0.3s;
+        }
+
+        nav ul li a:hover{
+            color:#ffd700;
+        }
+
+        /* Hero Section */
+        .hero{
+            text-align:center;
+            padding:80px 20px;
+            background:linear-gradient(rgba(31,60,136,0.8), rgba(31,60,136,0.8)),
+            url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?fit=crop&w=1400&q=80');
+            background-size:cover;
+            background-position:center;
+            color:white;
+        }
+
+        .hero h1{
+            font-size:48px;
+            margin-bottom:20px;
+        }
+
+        .hero p{
+            font-size:20px;
+            width:70%;
+            margin:auto;
+            line-height:1.6;
+        }
+
+        .hero .btn{
+            margin-top:30px;
+            display:inline-block;
+            padding:12px 28px;
+            background:#ffd700;
+            color:#1f3c88;
+            text-decoration:none;
+            font-weight:bold;
+            border-radius:6px;
+            transition:0.3s;
+        }
+
+        .hero .btn:hover{
+            background:white;
+        }
+
+        /* Features */
+        .features{
+            padding:60px 50px;
+            text-align:center;
+        }
+
+        .features h2{
+            margin-bottom:40px;
+            color:#1f3c88;
+        }
+
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:25px;
+        }
+
+        .card{
+            background:white;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-5px);
+        }
+
+        .card h3{
+            color:#1f3c88;
+            margin-bottom:15px;
+        }
+
+        .card p{
+            color:#555;
+            line-height:1.6;
+        }
+
+        /* About Section */
+        .about{
+            background:white;
+            padding:60px 50px;
+            text-align:center;
+        }
+
+        .about h2{
+            color:#1f3c88;
+            margin-bottom:20px;
+        }
+
+        .about p{
+            max-width:900px;
+            margin:auto;
+            line-height:1.8;
+            color:#444;
+        }
+
+        /* Footer */
+        footer{
+            background:#1f3c88;
+            color:white;
+            text-align:center;
+            padding:18px;
+            margin-top:40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">SMS Portal</div>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Students</a></li>
+            <li><a href="#">Courses</a></li>
+            <li><a href="#">LMS</a></li>
+            <li><a href="#">Assignments</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Welcome to Student Management System</h1>
+        <p>
+            A centralized platform to manage student records, learning materials,
+            assignments, coding practice, MCQ tests, and class schedules. Improve
+            collaboration between students, faculty, and administrators with a
+            secure and efficient digital environment.
+        </p>
+
+        <a href="#" class="btn">Get Started</a>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <h2>Our Features</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>📚 LMS Materials</h3>
+                <p>Access study notes, PDFs, lecture videos, and reference materials uploaded by the faculty.</p>
+            </div>
+
+            <div class="card">
+                <h3>📝 MCQ Arena</h3>
+                <p>Practice multiple-choice questions and improve your knowledge with regular assessments.</p>
+            </div>
+
+            <div class="card">
+                <h3>💻 Coding Practice</h3>
+                <p>Enhance your programming skills by solving coding challenges and practical exercises.</p>
+            </div>
+
+            <div class="card">
+                <h3>📅 Class Schedule</h3>
+                <p>Stay updated with daily class timings, upcoming events, and academic activities.</p>
+            </div>
+
+            <div class="card">
+                <h3>📂 Assignments</h3>
+                <p>View, submit, and track assignments with deadlines and feedback from instructors.</p>
+            </div>
+
+            <div class="card">
+                <h3>👨‍💼 Admin Dashboard</h3>
+                <p>Manage students, courses, learning materials, and announcements from a single dashboard.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about">
+        <h2>About the Portal</h2>
+        <p>
+            The Student Management System is designed to simplify academic
+            administration and improve the learning experience. It provides a
+            user-friendly interface for managing educational resources, monitoring
+            student progress, and facilitating communication between students and
+            administrators. The portal supports digital learning by integrating
+            LMS materials, assignments, coding practice, and real-time updates
+            into one platform.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Student Management System | All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
